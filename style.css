@@ -1,22 +1,102 @@
-*{
-    margin:0;
-    background-color: #f4f4;
-    padding: 20px;
+/* Reset & base styles */
+* {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
     font-family: 'Segoe UI', sans-serif;
 }
 
-body{
+/* Page background */
+body {
     background: linear-gradient(120deg, #6a11cb, #2575fc);
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
-.app{
-    background: white;
+
+/* App container */
+.app {
+    background: #ffffff;
     width: 380px;
     padding: 20px;
     border-radius: 15px;
-    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-family: 'Courier New', monospace;
+}
+
+/* Input section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+/* Inputs & buttons */
+input,
+select,
+button {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Button styling */
+button {
+    background: #e6bcde;
+    color: #333;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #e297d4;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.filters button.active {
+    background: #e297d4;
+    color: #000;
+    opacity: 0.85;
+}
+
+/* Task list */
+ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+/* Priority colors */
+.high {
+    background: #ffcccc;
+}
+
+.medium {
+    background: #fff0b3;
+}
+
+.low {
+    background: #d4f8d4;
 }
